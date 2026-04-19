@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TODO Delete</title>
+</head>
+<body>
+
+<h2>TODO List</h2>
+
+<form method="POST">
+    <input type="text" name="task">
+    <button type="submit">Qo‘shish</button>
+</form>
+
+<ul>
+{% for t in tasks %}
+    <li>
+        {{ t }}
+        <a href="/delete/{{ loop.index0 }}">❌</a>
+    </li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
